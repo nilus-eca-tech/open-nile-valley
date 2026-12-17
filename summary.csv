@@ -1,0 +1,4 @@
+plot_id,crop,observation_date,area_m2,area_ha,area_feddan,ndvi,ndmi,status
+"MNY-DEMO-001","Wheat","2026-12-01","7652","0.765","1.822","0.761","0.433","Healthy"
+"MNY-DEMO-002","Alfalfa (Berseem)","2026-12-01","5903","0.59","1.405","0.511","0.153","Moderate Stress - Monitor"
+"MNY-DEMO-003","Citrus Orchard","2026-12-01","12790","1.279","3.045","0.256","-0.069","High Stress - Inspect Field"
