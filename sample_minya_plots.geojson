@@ -1,0 +1,82 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample_minya_smallholder_plots",
+  "note": "Synthetic, anonymized demonstration polygons in Minya Governorate, Egypt (not live farmer records).",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "MNY-DEMO-001",
+        "crop": "Wheat",
+        "observation_date": "2026-12-01",
+        "sentinel_bands": {
+          "B04_red": 0.065,
+          "B08_nir": 0.48,
+          "B11_swir1": 0.19
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [30.7412, 28.0981],
+            [30.7422, 28.0981],
+            [30.7422, 28.0988],
+            [30.7412, 28.0988],
+            [30.7412, 28.0981]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "MNY-DEMO-002",
+        "crop": "Alfalfa (Berseem)",
+        "observation_date": "2026-12-01",
+        "sentinel_bands": {
+          "B04_red": 0.11,
+          "B08_nir": 0.34,
+          "B11_swir1": 0.25
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [30.7430, 28.0975],
+            [30.7439, 28.0975],
+            [30.7439, 28.0981],
+            [30.7430, 28.0981],
+            [30.7430, 28.0975]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "MNY-DEMO-003",
+        "crop": "Citrus Orchard",
+        "observation_date": "2026-12-01",
+        "sentinel_bands": {
+          "B04_red": 0.16,
+          "B08_nir": 0.27,
+          "B11_swir1": 0.31
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [30.7450, 28.0968],
+            [30.7463, 28.0968],
+            [30.7463, 28.0977],
+            [30.7450, 28.0977],
+            [30.7450, 28.0968]
+          ]
+        ]
+      }
+    }
+  ]
+}

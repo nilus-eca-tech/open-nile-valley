@@ -1,0 +1,42 @@
+{
+  "project": "Open Nile Valley",
+  "note": "Output generated from anonymized synthetic sample data.",
+  "generated_at": "2026-12-16T22:03:03.522Z",
+  "plot_count": 3,
+  "total_area_feddan": 6.272,
+  "plots": [
+    {
+      "plot_id": "MNY-DEMO-001",
+      "crop": "Wheat",
+      "observation_date": "2026-12-01",
+      "area_m2": 7652,
+      "area_ha": 0.765,
+      "area_feddan": 1.822,
+      "ndvi": 0.761,
+      "ndmi": 0.433,
+      "status": "Healthy"
+    },
+    {
+      "plot_id": "MNY-DEMO-002",
+      "crop": "Alfalfa (Berseem)",
+      "observation_date": "2026-12-01",
+      "area_m2": 5903,
+      "area_ha": 0.59,
+      "area_feddan": 1.405,
+      "ndvi": 0.511,
+      "ndmi": 0.153,
+      "status": "Moderate Stress - Monitor"
+    },
+    {
+      "plot_id": "MNY-DEMO-003",
+      "crop": "Citrus Orchard",
+      "observation_date": "2026-12-01",
+      "area_m2": 12790,
+      "area_ha": 1.279,
+      "area_feddan": 3.045,
+      "ndvi": 0.256,
+      "ndmi": -0.069,
+      "status": "High Stress - Inspect Field"
+    }
+  ]
+}
