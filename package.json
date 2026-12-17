@@ -1,0 +1,26 @@
+{
+  "name": "open-nile-valley",
+  "version": "0.1.0",
+  "description": "Open-source satellite and soil-calibration toolkit for smallholder farming cooperatives in the Nile Valley.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "open-source",
+    "agritech",
+    "sentinel-2",
+    "ndvi",
+    "ndmi",
+    "smallholder-farmers",
+    "climate-data",
+    "geojson",
+    "egypt"
+  ],
+  "author": "Mahmoud Mohamed Nasr",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
